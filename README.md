@@ -14,3 +14,5 @@ Lancer en local : `npm install && npm start` puis http://localhost:3000
 - **Semaine 1** : plombier, électricien, manutention, propreté. À partir de la **semaine 2**, 2 intervenants changent chaque semaine (arrivent à tour de rôle : serrurier, storiste, sûreté, CVC, informatique) et les 4 boutons changent de place.
 - **Ascenseur en panne** : exactement 2 fois par semaine (jours tirés au sort pour la semaine, annoncés dans le brief ; pas de panne le jour 1).
 - **Renforts** : on n'embauche plus pour toujours mais **pour une journée** (achetés avant, perdus à la fin de la journée). L'équipe de base reste 1 intervenant par métier.
+
+📘 Récap technique complet (pour maintenir ou recréer le jeu) : [RECAP_TECHNIQUE.md](RECAP_TECHNIQUE.md)
